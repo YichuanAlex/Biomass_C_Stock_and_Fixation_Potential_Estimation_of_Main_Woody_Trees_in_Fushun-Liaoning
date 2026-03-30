@@ -835,7 +835,7 @@ Chapter 6: Conclusions and Recommendations
 
 **中文:**
 ```
-姜子西。(2026). 辽宁省抚顺县主要乔木树种（组）生物量碳储量估算及固碳潜力研究 (硕士学位论文). 辽宁师范大学，大连.
+江子曦。(2026). 辽宁省抚顺县主要乔木树种（组）生物量碳储量估算及固碳潜力研究 (硕士学位论文). 辽宁师范大学，大连.
 ```
 
 ---
@@ -863,7 +863,7 @@ For questions, suggestions, or collaborations, please contact:
 **中文:**
 如有问题、建议或合作意向，请联系：
 
-- **作者**: 姜子西 (YichuanAlex)
+- **作者**: 江子曦 (YichuanAlex)
 - **邮箱**: jiangzixi1527435659@gmail.com
 - **GitHub**: https://github.com/YichuanAlex
 - **单位**: 辽宁师范大学，中国大连
